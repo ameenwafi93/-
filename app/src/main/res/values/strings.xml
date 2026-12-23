@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">ترجم فوري</string>
+    <string name="app_subtitle">مترجم الصوت والشاشة الفوري</string>
+
+    <!-- Navigation -->
+    <string name="nav_live_studio">الترجمة المباشرة</string>
+    <string name="nav_quick_translate">نص وصورة</string>
+    <string name="nav_overlay_settings">مظهر العائمة</string>
+
+    <!-- Permissions & Readiness -->
+    <string name="permissions_title">تجهيز الأذونات للترجمة فوق التطبيقات</string>
+    <string name="perm_overlay_label">الظهور فوق التطبيقات</string>
+    <string name="perm_mic_label">إذن الصوت والميكروفون</string>
+    <string name="perm_notif_label">إشعار التشغيل المباشر</string>
+    <string name="perm_granted">مفعّل</string>
+    <string name="perm_required">تفعيل</string>
+
+    <!-- Modes & Controls -->
+    <string name="btn_start_live">ابدأ الترجمة الفورية العائمة</string>
+    <string name="btn_stop_live">إيقاف الترجمة الفورية</string>
+    <string name="label_source_language">لغة المصدر</string>
+    <string name="label_target_language">الترجمة إلى</string>
+    <string name="label_capture_mode">مصدر الالتقاط</string>
+    <string name="label_speed_mode">أداء المحرك</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">خدمة الترجمة الفورية</string>
+    <string name="notif_channel_desc">يعرض حالة الترجمة المباشرة للصوت والشاشة</string>
+    <string name="notif_title">ترجم فوري يعمل الآن</string>
+    <string name="notif_body">يتم التقاط وترجمة الصوت والنصوص مباشرة</string>
+    <string name="notif_action_stop">إيقاف</string>
+    <string name="notif_action_capture_screen">ترجمة الشاشة</string>
+
+    <!-- Overlay -->
+    <string name="overlay_waiting">بانتظار الصوت أو النص للترجمة...</string>
+    <string name="overlay_listening">جاري الاستماع والترجمة الفورية...</string>
+    <string name="overlay_paused">متوقف مؤقتاً</string>
+    <string name="overlay_translate_screen_cd">ترجمة النص الظاهر على الشاشة الآن</string>
+    <string name="overlay_pause_cd">إيقاف مؤقت أو استئناف</string>
+    <string name="overlay_minimize_cd">تصغير النافذة العائمة</string>
+    <string name="overlay_expand_cd">توسيع نافذة الترجمة</string>
+    <string name="overlay_close_cd">إغلاق الترجمة العائمة</string>
+
+    <!-- Quick Translate -->
+    <string name="quick_input_hint">اكتب أو الصق أي نص لترجمته فوراً...</string>
+    <string name="quick_translate_btn">ترجمة فورية</string>
+    <string name="quick_pick_image_btn">ترجمة صورة أو لقطة شاشة</string>
+    <string name="quick_copy">نسخ</string>
+    <string name="quick_speak">نطق</string>
+    <string name="quick_clear">مسح</string>
+
+    <!-- Errors -->
+    <string name="error_overlay_permission_needed">يرجى السماح بإذن الظهور فوق التطبيقات لعرض الترجمة أثناء مشاهدة الريلز.</string>
+    <string name="error_audio_permission_needed">يرجى منح إذن الصوت لالتقاط صوت الهاتف والميكروفون.</string>
+</resources>

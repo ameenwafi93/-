@@ -1,0 +1,6 @@
+{
+  "name": "ترجم فوري",
+  "description": "تطبيق ترجمة فورية للصوت والنصوص الظاهرة على الشاشة يدعم العربية وجميع اللغات بدقة وسرعة عالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
